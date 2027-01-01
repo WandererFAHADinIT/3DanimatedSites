@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Hoshimori — Drop 07: Last Train to Dawn</title>
+  <meta name="description" content="Hoshimori Drop 07 — hand-finished anime collectibles, manga and streetwear. 777 numbered pieces. One night only." />
+  <meta name="theme-color" content="#0a0816" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2212%22 fill=%22%23ff3d2e%22/%3E%3Ctext x=%2232%22 y=%2245%22 font-size=%2236%22 text-anchor=%22middle%22 fill=%22%23f3ead9%22 font-family=%22serif%22 font-weight=%22800%22%3E%E6%98%9F%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Shippori+Mincho+B1:wght@600;800&family=Space+Mono:wght@400;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body class="is-loading">
+
+  <!-- ============ loader ============ -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <span class="loader-kanji">星守</span>
+      <span class="loader-line"><i id="loaderBar"></i></span>
+      <span class="loader-meta"><span>Boarding Drop 07</span><b id="loaderPct">00</b></span>
+    </div>
+    <div class="loader-curtain top"></div>
+    <div class="loader-curtain bottom"></div>
+  </div>
+
+  <canvas id="world" aria-hidden="true"></canvas>
+  <div class="fx-vignette" aria-hidden="true"></div>
+  <div class="fx-grain" aria-hidden="true"></div>
+  <div class="cursor" id="cursor" aria-hidden="true"><span></span></div>
+
+  <!-- ============ chrome ============ -->
+  <header class="chrome">
+    <a class="mark" href="#gate" data-goto="0" aria-label="Hoshimori — back to the gate">
+      <span class="mark-seal">星<br>守</span>
+      <span class="mark-word">HOSHIMORI<small>Goods for the night shift</small></span>
+    </a>
+    <div class="chrome-right">
+      <span class="live-chip"><i></i>Drop 07 departs in <b data-count="short">—</b></span>
+      <button class="chip-btn" id="bagBtn" aria-live="polite"><span class="chip-label">Collection</span><span class="chip-star" aria-hidden="true">✦</span> <span class="bag-count" id="bagCount">0</span></button>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu"><span class="menu-lines"><i></i><i></i></span><span class="menu-label">Menu</span></button>
+    </div>
+  </header>
+
+  <nav class="rail" id="rail" aria-label="Chapters">
+    <ol>
+      <li><a href="#gate" data-goto="0"><span>01</span><em>The Gate</em></a></li>
+      <li><a href="#vault" data-goto="1"><span>02</span><em>The Vault</em></a></li>
+      <li><a href="#ember" data-goto="2"><span>03</span><em>Ember Shrine</em></a></li>
+      <li><a href="#tide" data-goto="3"><span>04</span><em>Tidal Archive</em></a></li>
+      <li><a href="#sakura" data-goto="4"><span>05</span><em>Sakura Static</em></a></li>
+      <li><a href="#exhibit" data-goto="5"><span>06</span><em>Exhibition</em></a></li>
+      <li><a href="#drop" data-goto="6"><span>07</span><em>The Drop</em></a></li>
+    </ol>
+  </nav>
+
+  <div class="hud" aria-hidden="true">
+    <div class="hud-chapter"><span id="hudNum">01</span><span class="hud-sep">/ 07</span><span id="hudName">The Gate</span></div>
+    <div class="hud-bar"><i id="hudBar"></i></div>
+    <div class="hud-coords" id="hudCoords">35.0116° N · 135.7681° E</div>
+  </div>
+
+  <!-- ============ menu overlay ============ -->
+  <div class="menu" id="menu" aria-hidden="true">
+    <div class="menu-bg" aria-hidden="true">夜明け</div>
+    <ol class="menu-list">
+      <li><a href="#gate" data-goto="0"><span>01</span>The Gate<em>門</em></a></li>
+      <li><a href="#vault" data-goto="1"><span>02</span>The Vault<em>宝物庫</em></a></li>
+      <li><a href="#ember" data-goto="2"><span>03</span>Ember Shrine<em>炎</em></a></li>
+      <li><a href="#tide" data-goto="3"><span>04</span>Tidal Archive<em>潮</em></a></li>
+      <li><a href="#sakura" data-goto="4"><span>05</span>Sakura Static<em>桜</em></a></li>
+      <li><a href="#exhibit" data-goto="5"><span>06</span>Exhibition<em>展示室</em></a></li>
+      <li><a href="#drop" data-goto="6"><span>07</span>The Drop<em>限定</em></a></li>
+    </ol>
+    <div class="menu-foot"><span>Drop 07 · 12.07.2026 · 19:00 JST</span><span>Kyoto · Tokyo · Online</span></div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <main id="flight">
+
+    <!-- 01 — HERO -->
+    <section class="ch ch-gate" id="gate" data-ch="0" style="--h: 175vh">
+      <div class="stage">
+        <div class="hero-copy">
+          <p class="eyebrow reveal"><span class="dot"></span>Drop 07 <span class="jp">夜明け行き</span> 12.07.2026</p>
+          <h1 class="hero-title">
+            <span class="ln"><span>Last train</span></span>
+            <span class="ln"><span><em>to</em> dawn<i class="period">.</i></span></span>
+          </h1>
+          <p class="hero-sub reveal">Hand-finished collectibles, a seven-volume manga box and the wearables of a world that only exists between midnight and first light. Released once. Numbered forever.</p>
+          <div class="cta-row reveal">
+            <a class="btn-primary" href="#vault" data-goto="1"><span>Explore Collection</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+            <a class="btn-ghost" href="#drop" data-goto="6">Reserve a seat</a>
+          </div>
+        </div>
+        <p class="hero-vert" aria-hidden="true">星を守る者たちへ</p>
+        <ul class="hero-meta reveal" aria-label="Drop facts">
+          <li><b>777</b><span>numbered pieces</span></li>
+          <li><b>03</b><span>colourways</span></li>
+          <li><b>01</b><span>night only</span></li>
+        </ul>
+        <div class="scroll-cue" aria-hidden="true"><span>Scroll to board</span><i></i></div>
+      </div>
+    </section>
+
+    <!-- 02 — SHOWCASE -->
+    <section class="ch ch-vault" id="vault" data-ch="1" style="--h: 260vh">
+      <div class="stage">
+        <header class="vault-head">
+          <p class="eyebrow reveal"><span class="num">02</span>The Vault <span class="jp">宝物庫</span></p>
+          <h2 class="title reveal">Objects with<br><em>a backstory.</em></h2>
+          <p class="lede reveal">Every piece in Drop 07 belongs to one story — the night the Hoshimori kept the last train running. Tap a tag to add it to your collection.</p>
+        </header>
+        <div class="tags" id="tags">
+          <button class="tag" data-key="figure" data-name="Kitsune Ronin 1/7 Figure"><i class="tag-pin"></i><span class="tag-no">01</span><span class="tag-body"><b>Kitsune Ronin</b><small>1/7 figure · Ed. of 300</small></span><span class="tag-price">¥38,000</span><span class="tag-add">+</span></button>
+          <button class="tag" data-key="manga" data-name="Yoake Collector Box"><i class="tag-pin"></i><span class="tag-no">02</span><span class="tag-body"><b>Yoake Collector Box</b><small>Vol. 01–07 · foil slipcase</small></span><span class="tag-price">¥14,800</span><span class="tag-add">+</span></button>
+          <button class="tag" data-key="hoodie" data-name="Lantern Oversized Hoodie"><i class="tag-pin"></i><span class="tag-no">03</span><span class="tag-body"><b>Lantern Hoodie</b><small>480gsm · oversized</small></span><span class="tag-price">¥18,500</span><span class="tag-add">+</span></button>
+          <button class="tag" data-key="poster" data-name="Moon Tide Giclée Print"><i class="tag-pin"></i><span class="tag-no">04</span><span class="tag-body"><b>Moon Tide Print</b><small>A2 giclée · signed</small></span><span class="tag-price">¥9,200</span><span class="tag-add">+</span></button>
+          <button class="tag" data-key="charm" data-name="Star Charm Keychain"><i class="tag-pin"></i><span class="tag-no">05</span><span class="tag-body"><b>Star Charm</b><small>acrylic · gold chain</small></span><span class="tag-price">¥2,400</span><span class="tag-add">+</span></button>
+          <button class="tag" data-key="pins" data-name="Shrine Pin Set"><i class="tag-pin"></i><span class="tag-no">06</span><span class="tag-body"><b>Shrine Pin Set</b><small>3 enamel pins</small></span><span class="tag-price">¥3,600</span><span class="tag-add">+</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 — EMBER -->
+    <section class="ch ch-ember" id="ember" data-ch="2" style="--h: 220vh">
+      <div class="stage">
+        <div class="mega-kanji" aria-hidden="true">炎</div>
+        <div class="col-copy right">
+          <p class="eyebrow reveal"><span class="num">Collection I</span>Ember Shrine</p>
+          <h2 class="title reveal">Lit by a thousand<br><em>lanterns.</em></h2>
+          <p class="lede reveal">Fox-fire reds, gold leaf and lacquer black. The Ember line is cut from shrine colours and finished by hand in a Kyoto workshop that has painted festival masks since 1931.</p>
+          <ol class="col-list reveal">
+            <li><span>01</span><b>Fox-Fire Haori Jacket</b><em>¥42,000</em></li>
+            <li><span>02</span><b>Kitsune Ronin — Ember Ed.</b><em>¥38,000</em></li>
+            <li><span>03</span><b>Fox-Fire Print, 50×70</b><em>¥9,200</em></li>
+          </ol>
+          <a class="link-arrow reveal" href="#ember">Enter the shrine <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 — TIDE -->
+    <section class="ch ch-tide" id="tide" data-ch="3" style="--h: 220vh">
+      <div class="stage">
+        <div class="marquee" aria-hidden="true"><div class="marquee-track"><span>TIDAL ARCHIVE · 潮騒 · TIDAL ARCHIVE · 潮騒 · </span><span>TIDAL ARCHIVE · 潮騒 · TIDAL ARCHIVE · 潮騒 · </span></div></div>
+        <div class="col-copy left low">
+          <p class="eyebrow reveal"><span class="num">Collection II</span>Tidal Archive</p>
+          <h2 class="title reveal">A library at<br><em>high tide.</em></h2>
+          <p class="lede reveal">The complete <i>Yoake</i> saga — seven volumes, foil-stamped covers and a slipcase that opens like a breaking wave. Plus giclée prints pulled from the original storyboards.</p>
+          <ol class="col-list reveal">
+            <li><span>01</span><b>Yoake Collector Box 01–07</b><em>¥14,800</em></li>
+            <li><span>02</span><b>Moon Tide Giclée, A2</b><em>¥9,200</em></li>
+            <li><span>03</span><b>Kitsune Ronin — Tide Ed.</b><em>¥39,500</em></li>
+          </ol>
+        </div>
+        <div class="tide-index reveal" aria-hidden="true">
+          <span>VOL.</span><b>01—07</b><small>1,904 pages · 7 foil covers</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 — SAKURA -->
+    <section class="ch ch-sakura" id="sakura" data-ch="4" style="--h: 220vh">
+      <div class="stage">
+        <h2 class="static-title" aria-label="Sakura Static">
+          <span data-t="SAKURA">SAKURA</span>
+          <span data-t="STATIC">STATIC</span>
+        </h2>
+        <div class="col-copy right low">
+          <p class="eyebrow reveal"><span class="num">Collection III</span>Sakura Static <span class="jp">桜</span></p>
+          <h2 class="title small reveal">Soft colours,<br><em>loud signal.</em></h2>
+          <p class="lede reveal">Oversized streetwear printed with blossom static — heavyweight 480gsm cotton, garment-dyed in petal pink and paper white, boxy and dropped at the shoulder.</p>
+          <ol class="col-list reveal">
+            <li><span>01</span><b>Static Oversized Hoodie</b><em>¥18,500</em></li>
+            <li><span>02</span><b>Petal Signal Tee</b><em>¥7,800</em></li>
+            <li><span>03</span><b>Blossom Star Charm</b><em>¥2,400</em></li>
+          </ol>
+          <div class="sizes reveal" role="group" aria-label="Sizes">
+            <button>S</button><button class="on">M</button><button>L</button><button>XL</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 — EXHIBITION -->
+    <section class="ch ch-exhibit" id="exhibit" data-ch="5" style="--h: 320vh">
+      <div class="stage" id="exStage">
+        <div class="ex-copy">
+          <p class="eyebrow reveal"><span class="num">06</span>The Exhibition <span class="jp">展示室</span></p>
+          <h2 class="title reveal">Kitsune Ronin.<br><em>1/7 scale.</em></h2>
+          <p class="lede reveal">Turn her in the vitrine. 27 cm of hand-painted PVC and clear resin, sculpted over fourteen months.</p>
+          <div class="swatches reveal" role="radiogroup" aria-label="Colourway">
+            <button class="sw on" data-cw="ember" role="radio" aria-checked="true"><i style="--c:#ff3d2e"></i>Ember</button>
+            <button class="sw" data-cw="tide" role="radio" aria-checked="false"><i style="--c:#43e0dc"></i>Tide</button>
+            <button class="sw" data-cw="sakura" role="radio" aria-checked="false"><i style="--c:#ff8fbf"></i>Sakura</button>
+          </div>
+          <dl class="specs reveal">
+            <div><dt>Height</dt><dd>27 cm</dd></div>
+            <div><dt>Material</dt><dd>PVC · ABS · resin</dd></div>
+            <div><dt>Edition</dt><dd>300 / colourway</dd></div>
+            <div><dt>Ships</dt><dd>March 2027</dd></div>
+          </dl>
+          <button class="btn-primary reveal" data-add="Kitsune Ronin 1/7 Figure"><span>Add to collection — ¥38,000</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+        </div>
+        <div class="drag-hint" aria-hidden="true"><svg viewBox="0 0 40 16"><path d="M2 8h36M8 2 2 8l6 6M32 2l6 6-6 6"/></svg>Drag to rotate</div>
+        <div class="spots">
+          <button class="spot" data-spot="sculpt"><i></i><span><b>Hand-sculpted face</b>Two swappable expressions & magnetic ears.</span></button>
+          <button class="spot" data-spot="katana"><i></i><span><b>Die-cast tsuba</b>Real metal guard, lacquered scabbard.</span></button>
+          <button class="spot" data-spot="tails"><i></i><span><b>Resin fox tails</b>Graduated colour that glows under UV.</span></button>
+          <button class="spot" data-spot="base"><i></i><span><b>Numbered base</b>Individually numbered, with certificate.</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 — THE DROP -->
+    <section class="ch ch-drop" id="drop" data-ch="6" style="--h: 260vh">
+      <div class="stage">
+        <div class="drop-copy">
+          <p class="eyebrow reveal"><span class="num">07</span>The Drop <span class="jp">限定</span></p>
+          <h2 class="title reveal">One departure.<br><em>777 seats.</em></h2>
+          <div class="countdown reveal" aria-label="Time until Drop 07">
+            <div><b data-count="d">00</b><span>days</span></div>
+            <div><b data-count="h">00</b><span>hrs</span></div>
+            <div><b data-count="m">00</b><span>min</span></div>
+            <div><b data-count="s">00</b><span>sec</span></div>
+          </div>
+          <button class="btn-primary small drop-cta js-waitlist reveal"><span>Join the waitlist</span></button>
+        </div>
+        <div class="board reveal" aria-label="Departures board">
+          <div class="board-head"><span>Departures <i>出発</i></span><span class="board-clock" id="boardClock">--:--</span></div>
+          <div class="board-row th"><span>Time</span><span>Service</span><span>Plat.</span><span>Status</span></div>
+          <div class="board-row"><span>19:00</span><span><em>Limited Edition</em>Kitsune Ronin · Ember</span><span>07</span><span class="st st-board">Boarding</span></div>
+          <div class="board-row"><span>19:07</span><span><em>Collector's Edition</em>Yoake Box 01–07</span><span>03</span><span class="st">On time</span></div>
+          <div class="board-row"><span>20:00</span><span><em>Exclusive</em>Sakura Static capsule</span><span>05</span><span class="st st-mem">Members</span></div>
+          <div class="board-row"><span>21:30</span><span><em>New Arrivals</em>Tidal prints & pins</span><span>02</span><span class="st">On time</span></div>
+        </div>
+        <div class="ticket reveal">
+          <div class="ticket-main">
+            <span class="ticket-line">HOSHIMORI LINE · 星守線</span>
+            <div class="ticket-route"><div><small>From</small><b>Midnight</b></div><svg viewBox="0 0 60 12" aria-hidden="true"><path d="M0 6h56M50 1l6 5-6 5"/></svg><div><small>To</small><b>Dawn</b></div></div>
+            <div class="ticket-meta"><span>Seat <b>07-A</b></span><span>Car <b>03</b></span><span>No. <b>0001/0777</b></span></div>
+          </div>
+          <div class="ticket-stub">
+            <button class="btn-primary small js-waitlist" id="waitlistBtn"><span>Join the waitlist</span></button>
+            <span class="barcode" aria-hidden="true"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="ch ch-moon" id="moon" data-ch="7">
+      <div class="foot-inner">
+        <div class="foot-top">
+          <p class="foot-kicker">See you on the platform.<span class="jp">また夜明けに。</span></p>
+          <form class="newsletter" id="newsletter">
+            <label for="email">Get the boarding call</label>
+            <div class="nl-field"><input id="email" type="email" placeholder="you@night-shift.jp" required autocomplete="email" /><button type="submit" aria-label="Subscribe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></button></div>
+            <small class="nl-note" id="nlNote">One email per drop. Never more.</small>
+          </form>
+        </div>
+        <nav class="foot-nav" aria-label="Footer">
+          <div><h3>Collections</h3><a href="#ember" data-goto="2">Ember Shrine</a><a href="#tide" data-goto="3">Tidal Archive</a><a href="#sakura" data-goto="4">Sakura Static</a><a href="#vault" data-goto="1">The Vault</a></div>
+          <div><h3>Studio</h3><a href="#moon">About Hoshimori</a><a href="#moon">Artists</a><a href="#moon">Journal</a><a href="#moon">Stockists</a></div>
+          <div><h3>Help</h3><a href="#moon">Shipping</a><a href="#moon">Returns</a><a href="#moon">Size guide</a><a href="#moon">Contact</a></div>
+          <div><h3>Follow</h3><a href="#moon">Instagram ↗</a><a href="#moon">X / Twitter ↗</a><a href="#moon">TikTok ↗</a><a href="#moon">Discord ↗</a></div>
+        </nav>
+        <div class="foot-word" aria-hidden="true"><span>HOSHIMORI</span><em>星守</em></div>
+        <div class="foot-bottom">
+          <span>© 2026 Hoshimori Goods — a fictional brand concept. All characters original.</span>
+          <a href="#gate" data-goto="0" class="back-top">Back to the gate ↑</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
