@@ -1,0 +1,566 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta
+      name="description"
+      content="Atelier Morrow — a photographic study of architectural furniture in oak, travertine, wool and leather. Drawn and made in Copenhagen since MMXI."
+    />
+    <meta name="theme-color" content="#e7dfd1" />
+    <link
+      rel="preload"
+      as="image"
+      href="/images/arrival-wide.webp"
+      type="image/webp"
+      media="(min-aspect-ratio: 1/1)"
+      fetchpriority="high"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="/images/arrival-tall.webp"
+      type="image/webp"
+      media="(max-aspect-ratio: 1/1)"
+      fetchpriority="high"
+    />
+    <title>Atelier Morrow — Furniture for the architecture of living</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23e9e1d3'/%3E%3Cpath d='M15 45V19h7l10 14 10-14h7v26h-7V31L32 44 22 31v14z' fill='%231e1b17'/%3E%3C/svg%3E"
+    />
+  </head>
+  <body>
+    <div class="photo-stage" id="photoStage" aria-hidden="true"></div>
+    <div class="atmosphere" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <a class="brand" href="#arrival" data-goto="0">
+        <span class="brand__word">MORROW</span>
+        <span class="brand__sub">Atelier · Copenhagen</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="#signature" data-goto="1">Collection</a>
+        <a href="#interiors" data-goto="2">Interiors</a>
+        <a href="#studio" data-goto="3">Studio</a>
+        <a href="#craft" data-goto="4">Craft</a>
+      </nav>
+
+      <a class="enquire" href="#finale" data-goto="7">Enquire <span aria-hidden="true">↗</span></a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">
+        <span>Menu</span><i aria-hidden="true"></i>
+      </button>
+    </header>
+
+    <div class="menu" id="menu" aria-hidden="true">
+      <div class="menu__head">
+        <span class="brand__word">MORROW</span>
+        <button class="menu__close" type="button">Close</button>
+      </div>
+      <nav class="menu__nav" aria-label="Menu">
+        <a href="#arrival" data-goto="0"><span>01</span> Arrival</a>
+        <a href="#signature" data-goto="1"><span>02</span> Signature</a>
+        <a href="#interiors" data-goto="2"><span>03</span> Interiors</a>
+        <a href="#studio" data-goto="3"><span>04</span> Studio</a>
+        <a href="#craft" data-goto="4"><span>05</span> Craft</a>
+        <a href="#collection" data-goto="5"><span>06</span> Collection</a>
+        <a href="#philosophy" data-goto="6"><span>07</span> Philosophy</a>
+        <a href="#finale" data-goto="7"><span>08</span> Finale</a>
+      </nav>
+      <div class="menu__foot">
+        <a href="mailto:atelier@morrow.dk">atelier@morrow.dk</a>
+        <span>Bredgade 24 · Copenhagen</span>
+      </div>
+    </div>
+
+    <nav class="rail" id="rail" aria-label="Chapters"></nav>
+
+    <div class="hotspots" id="hotspots" aria-hidden="true"></div>
+
+    <div class="locator" aria-hidden="true">
+      <span class="locator__index">01</span>
+      <span class="locator__line"></span>
+      <span class="locator__name">Hall I — The Still House</span>
+    </div>
+
+    <div class="progress" aria-hidden="true"><span></span></div>
+
+    <main>
+      <!-- 01 · ARRIVAL -->
+      <section class="chapter" data-chapter="0" id="arrival" style="--band: 175vh">
+        <div class="chapter__overlay ch-hero theme-ink">
+          <div class="ch-hero__scrim" aria-hidden="true"></div>
+          <p class="eyebrow reveal" style="--d: 0">
+            <span>Collection N°04</span><i></i>The Still House
+          </p>
+
+          <h1 class="display ch-hero__title reveal" style="--d: 1">
+            Furniture for the<br /><em>architecture</em><br />of living.
+          </h1>
+
+          <div class="ch-hero__foot">
+            <div class="ch-hero__copy">
+              <p class="lede reveal" style="--d: 2">
+                Low, sculptural pieces in solid oak, travertine and linen. Drawn in
+                Copenhagen, made to be lived around for decades.
+              </p>
+              <a class="cta reveal" style="--d: 3" href="#signature" data-goto="1">
+                <span>Explore the collection</span><i aria-hidden="true"></i>
+              </a>
+            </div>
+            <div class="scroll-cue reveal" style="--d: 4">
+              <span>Scroll to enter</span>
+              <i aria-hidden="true"></i>
+            </div>
+          </div>
+
+          <div class="hero-meta reveal" style="--d: 3">
+            <span>Est. MMXI</span>
+            <span>55.6761° N</span>
+            <span>Hall I</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02 · SIGNATURE -->
+      <section class="chapter" data-chapter="1" id="signature" style="--band: 190vh">
+        <div class="chapter__overlay ch-split theme-ink">
+          <div class="ch-split__intro">
+            <p class="eyebrow reveal" style="--d: 0"><span>02</span><i></i>Signature pieces</p>
+            <h2 class="display reveal" style="--d: 1">Designed to be<br /><em>lived around.</em></h2>
+            <p class="lede reveal" style="--d: 2">
+              Six pieces, drawn once and refined for years. Proportions measured against
+              the body; surfaces chosen to age well.
+            </p>
+          </div>
+
+          <div class="ch-split__index">
+            <ol class="piece-list">
+              <li class="reveal" style="--d: 1">
+                <span class="piece-list__num">01</span>
+                <span class="piece-list__name">Séraphine</span>
+                <span class="piece-list__cat">Modular sofa</span>
+                <span class="piece-list__mat">Solid oak · bouclé wool</span>
+              </li>
+              <li class="reveal" style="--d: 1.2">
+                <span class="piece-list__num">02</span>
+                <span class="piece-list__name">Halden</span>
+                <span class="piece-list__cat">Lounge chair</span>
+                <span class="piece-list__mat">Bent oak · saddle leather</span>
+              </li>
+              <li class="reveal" style="--d: 1.4">
+                <span class="piece-list__num">03</span>
+                <span class="piece-list__name">Ora</span>
+                <span class="piece-list__cat">Dining table</span>
+                <span class="piece-list__mat">Travertine · solid walnut</span>
+              </li>
+              <li class="reveal" style="--d: 1.6">
+                <span class="piece-list__num">04</span>
+                <span class="piece-list__name">Elin</span>
+                <span class="piece-list__cat">Dining chair</span>
+                <span class="piece-list__mat">Ash · washed linen</span>
+              </li>
+              <li class="reveal" style="--d: 1.8">
+                <span class="piece-list__num">05</span>
+                <span class="piece-list__name">Vesper</span>
+                <span class="piece-list__cat">Coffee table</span>
+                <span class="piece-list__mat">Travertine · patinated brass</span>
+              </li>
+              <li class="reveal" style="--d: 2">
+                <span class="piece-list__num">06</span>
+                <span class="piece-list__name">Kestrel</span>
+                <span class="piece-list__cat">Shelving</span>
+                <span class="piece-list__mat">Walnut · blackened steel</span>
+              </li>
+            </ol>
+            <p class="tiny reveal" style="--d: 2.2">
+              Collection 04 — made to order, six to fourteen weeks
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03 · INTERIORS -->
+      <section class="chapter" data-chapter="2" id="interiors" style="--band: 175vh">
+        <div class="chapter__overlay ch-editorial theme-ink">
+          <p class="eyebrow reveal" style="--d: 0"><span>03</span><i></i>Interiors</p>
+          <h2 class="display ch-editorial__title reveal" style="--d: 1">
+            Rooms that<br /><em>hold the light.</em>
+          </h2>
+
+          <div class="ch-editorial__aside">
+            <p class="lede reveal" style="--d: 2">
+              We design from the room outward. A piece is finished when the afternoon
+              light falls well across it — and the room still feels quiet in the right
+              way.
+            </p>
+            <ul class="env-list">
+              <li class="reveal" style="--d: 2.2">
+                <span class="env-list__num">i</span>
+                <span class="env-list__name">The Quiet Living Room</span>
+                <span class="env-list__meta">Villa Alder, 2025</span>
+              </li>
+              <li class="reveal" style="--d: 2.4">
+                <span class="env-list__num">ii</span>
+                <span class="env-list__name">The Sunlit House</span>
+                <span class="env-list__meta">Mallorca, 2025</span>
+              </li>
+              <li class="reveal" style="--d: 2.6">
+                <span class="env-list__num">iii</span>
+                <span class="env-list__name">The Dark Room</span>
+                <span class="env-list__meta">Private library, 2024</span>
+              </li>
+            </ul>
+          </div>
+
+          <p class="pullquote reveal" style="--d: 2.8">
+            “Rooms hold the light. We build for the hour when they give it back.”
+          </p>
+        </div>
+      </section>
+
+      <!-- 04 · STUDIO -->
+      <section class="chapter" data-chapter="3" id="studio" style="--band: 185vh">
+        <div class="chapter__overlay ch-studio theme-paper">
+          <div class="ch-studio__intro">
+            <p class="eyebrow reveal" style="--d: 0"><span>04</span><i></i>The Studio</p>
+            <h2 class="display reveal" style="--d: 1">Halden,<br /><em>in the light.</em></h2>
+            <p class="lede reveal" style="--d: 2">
+              One solid oak frame, one quiet curve, one length of saddle leather. Shown
+              here in ivory bouclé; photographed at the atelier as the last light leaves
+              the room.
+            </p>
+          </div>
+
+          <div class="ch-studio__materials">
+            <p class="micro-label reveal" style="--d: 2.2">Upholstery</p>
+            <div class="swatches" role="group" aria-label="Choose upholstery">
+              <button
+                class="swatch is-active reveal"
+                style="--d: 2.3"
+                type="button"
+                data-material="ivory"
+                aria-pressed="true"
+              >
+                <span class="swatch__chip" style="--chip: #e4dac7"></span>
+                <span class="swatch__name">Ivory bouclé</span>
+              </button>
+              <button
+                class="swatch reveal"
+                style="--d: 2.4"
+                type="button"
+                data-material="olive"
+                aria-pressed="false"
+              >
+                <span class="swatch__chip" style="--chip: #76775c"></span>
+                <span class="swatch__name">Olive linen</span>
+              </button>
+              <button
+                class="swatch reveal"
+                style="--d: 2.5"
+                type="button"
+                data-material="cognac"
+                aria-pressed="false"
+              >
+                <span class="swatch__chip" style="--chip: #8a5230"></span>
+                <span class="swatch__name">Cognac leather</span>
+              </button>
+              <button
+                class="swatch reveal"
+                style="--d: 2.6"
+                type="button"
+                data-material="ink"
+                aria-pressed="false"
+              >
+                <span class="swatch__chip" style="--chip: #3a352f"></span>
+                <span class="swatch__name">Ink wool</span>
+              </button>
+            </div>
+            <p class="upholstery-note reveal" id="upholsteryNote" style="--d: 2.65" aria-live="polite"></p>
+          </div>
+
+          <dl class="studio-specs">
+            <div class="reveal" style="--d: 2.4">
+              <dt>Dimensions</dt>
+              <dd>W 78 × D 84 × H 86 cm</dd>
+            </div>
+            <div class="reveal" style="--d: 2.5">
+              <dt>Frame</dt>
+              <dd>Solid oak, hand-finished</dd>
+            </div>
+            <div class="reveal" style="--d: 2.6">
+              <dt>Edition</dt>
+              <dd>120 pieces, numbered</dd>
+            </div>
+          </dl>
+
+          <p class="studio-caption reveal" style="--d: 2.8">
+            Object 02 — photographed at the atelier, Copenhagen
+          </p>
+        </div>
+      </section>
+
+      <!-- 05 · CRAFT -->
+      <section class="chapter" data-chapter="4" id="craft" style="--band: 190vh">
+        <div class="chapter__overlay ch-craft theme-paper">
+          <div class="ch-craft__intro">
+            <p class="eyebrow reveal" style="--d: 0"><span>05</span><i></i>Materials &amp; craft</p>
+            <h2 class="display reveal" style="--d: 1">Nothing hidden,<br /><em>nothing rushed.</em></h2>
+            <p class="lede reveal" style="--d: 2">
+              A short list of honest materials, left to be what they are — oak that
+              darkens, marble that keeps its history, wool that softens with the years.
+            </p>
+          </div>
+
+          <ul class="material-list">
+            <li class="reveal" style="--d: 1.2">
+              <img
+                class="material-list__swatch"
+                src="/images/swatch-oak.webp"
+                alt=""
+                width="480"
+                height="300"
+                loading="lazy"
+              />
+              <span class="material-list__text">
+                <span class="material-list__name">European oak</span>
+                <span class="material-list__note">Jutland · hand-oiled</span>
+              </span>
+              <span class="material-list__num">01</span>
+            </li>
+            <li class="reveal" style="--d: 1.35">
+              <img
+                class="material-list__swatch"
+                src="/images/swatch-walnut.webp"
+                alt=""
+                width="480"
+                height="300"
+                loading="lazy"
+              />
+              <span class="material-list__text">
+                <span class="material-list__name">Black walnut</span>
+                <span class="material-list__note">Franconia · air-dried</span>
+              </span>
+              <span class="material-list__num">02</span>
+            </li>
+            <li class="reveal" style="--d: 1.5">
+              <img
+                class="material-list__swatch"
+                src="/images/swatch-linen.webp"
+                alt=""
+                width="480"
+                height="300"
+                loading="lazy"
+              />
+              <span class="material-list__text">
+                <span class="material-list__name">Bouclé wool</span>
+                <span class="material-list__note">Woven in Kortrijk</span>
+              </span>
+              <span class="material-list__num">03</span>
+            </li>
+            <li class="reveal" style="--d: 1.65">
+              <img
+                class="material-list__swatch"
+                src="/images/swatch-leather.webp"
+                alt=""
+                width="480"
+                height="300"
+                loading="lazy"
+              />
+              <span class="material-list__text">
+                <span class="material-list__name">Full-grain leather</span>
+                <span class="material-list__note">Vegetable-tanned · Tuscany</span>
+              </span>
+              <span class="material-list__num">04</span>
+            </li>
+            <li class="reveal" style="--d: 1.8">
+              <img
+                class="material-list__swatch"
+                src="/images/swatch-marble.webp"
+                alt=""
+                width="480"
+                height="300"
+                loading="lazy"
+              />
+              <span class="material-list__text">
+                <span class="material-list__name">Carrara marble</span>
+                <span class="material-list__note">Quarried in Tuscany</span>
+              </span>
+              <span class="material-list__num">05</span>
+            </li>
+            <li class="reveal" style="--d: 1.95">
+              <img
+                class="material-list__swatch"
+                src="/images/swatch-brass.webp"
+                alt=""
+                width="480"
+                height="300"
+                loading="lazy"
+              />
+              <span class="material-list__text">
+                <span class="material-list__name">Brushed brass</span>
+                <span class="material-list__note">Cast, left unlacquered</span>
+              </span>
+              <span class="material-list__num">06</span>
+            </li>
+          </ul>
+
+          <dl class="craft-facts">
+            <div class="reveal" style="--d: 2.1">
+              <dt>72</dt>
+              <dd>hours in a Halden frame</dd>
+            </div>
+            <div class="reveal" style="--d: 2.2">
+              <dt>04</dt>
+              <dd>ateliers, one finish: oil and time</dd>
+            </div>
+            <div class="reveal" style="--d: 2.3">
+              <dt>30</dt>
+              <dd>year repair promise on every piece</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <!-- 06 · COLLECTION -->
+      <section class="chapter" data-chapter="5" id="collection" style="--band: 180vh">
+        <div class="chapter__overlay ch-collection theme-ink">
+          <p class="eyebrow reveal" style="--d: 0"><span>06</span><i></i>Casa Serena</p>
+          <h2 class="display ch-collection__title reveal" style="--d: 1">
+            A collection for<br />the <em>long afternoon.</em>
+          </h2>
+
+          <div class="ch-collection__aside">
+            <p class="lede reveal" style="--d: 2">
+              Selected pieces in linen, oak and travertine for a house that opens to the
+              sea at four o’clock and stays open until the light goes.
+            </p>
+            <p class="caption reveal" style="--d: 2.2">
+              Casa Serena — Mallorca, 2025<br />
+              Interior architecture by Morrow Studio
+            </p>
+            <a class="cta reveal" style="--d: 2.4" href="#finale" data-goto="7">
+              <span>Discover the collection</span><i aria-hidden="true"></i>
+            </a>
+          </div>
+
+          <p class="pullquote pullquote--right reveal" style="--d: 2.3">
+            “Furniture that has<br />learned to wait.”
+          </p>
+        </div>
+      </section>
+
+      <!-- 07 · PHILOSOPHY -->
+      <section class="chapter" data-chapter="6" id="philosophy" style="--band: 180vh">
+        <div class="chapter__overlay ch-philosophy theme-paper">
+          <p class="eyebrow reveal" style="--d: 0"><span>07</span><i></i>Philosophy</p>
+          <h2 class="display ch-philosophy__title reveal" style="--d: 1">
+            Made for the<br /><em>next thirty years.</em>
+          </h2>
+          <p class="lede ch-philosophy__lede reveal" style="--d: 2">
+            We are not interested in the new for its own sake. We are interested in
+            proportion, patina and the quiet confidence of things made to be kept —
+            repaired, re-oiled, handed on.
+          </p>
+
+          <ul class="principles">
+            <li class="reveal" style="--d: 2.2">
+              <span>i</span>
+              <p>Proportion<br />before ornament.</p>
+            </li>
+            <li class="reveal" style="--d: 2.35">
+              <span>ii</span>
+              <p>Material<br />before trend.</p>
+            </li>
+            <li class="reveal" style="--d: 2.5">
+              <span>iii</span>
+              <p>Repair<br />before replace.</p>
+            </li>
+          </ul>
+
+          <p class="signature reveal" style="--d: 2.7">
+            Atelier Morrow — Copenhagen, since MMXI
+          </p>
+        </div>
+      </section>
+
+      <!-- 08 · FINALE -->
+      <section class="chapter" data-chapter="7" id="finale" style="--band: 235vh">
+        <div class="chapter__overlay ch-finale theme-paper">
+          <div class="ch-finale__statement">
+            <p class="eyebrow reveal" style="--d: 0"><span>08</span><i></i>The end of the tour</p>
+            <h2 class="display reveal" style="--d: 1">Come and sit<br /><em>for a while.</em></h2>
+            <div class="ch-finale__actions reveal" style="--d: 2">
+              <a class="cta cta--light" href="#signature" data-goto="1">
+                <span>Discover the collection</span><i aria-hidden="true"></i>
+              </a>
+              <a class="cta cta--ghost" href="mailto:atelier@morrow.dk">
+                <span>Enquire</span><i aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+
+          <footer class="site-foot">
+            <div class="site-foot__brand reveal" style="--d: 2.2">
+              <span class="brand__word">MORROW</span>
+              <p>
+                Furniture for the architecture of living. Drawn and finished in
+                Copenhagen since MMXI.
+              </p>
+            </div>
+
+            <nav class="site-foot__col reveal" style="--d: 2.3" aria-label="Collection">
+              <p>Index</p>
+              <a href="#signature" data-goto="1">Collection</a>
+              <a href="#interiors" data-goto="2">Interiors</a>
+              <a href="#studio" data-goto="3">Studio</a>
+              <a href="#craft" data-goto="4">Craft</a>
+            </nav>
+
+            <div class="site-foot__col reveal" style="--d: 2.4">
+              <p>Atelier</p>
+              <a href="mailto:atelier@morrow.dk">atelier@morrow.dk</a>
+              <span>Bredgade 24</span>
+              <span>1260 Copenhagen K</span>
+              <span>By appointment</span>
+            </div>
+
+            <div class="site-foot__col reveal" style="--d: 2.5">
+              <p>Follow</p>
+              <a href="https://www.instagram.com" target="_blank" rel="noreferrer">Instagram</a>
+              <a href="https://www.pinterest.com" target="_blank" rel="noreferrer">Pinterest</a>
+              <a href="#philosophy" data-goto="6">Journal</a>
+            </div>
+
+            <div class="site-foot__legal reveal" style="--d: 2.6">
+              <span>© 2026 Atelier Morrow. All rights reserved.</span>
+              <span>Photography under the Unsplash &amp; Pexels licenses</span>
+              <span>Designed in Copenhagen</span>
+              <button class="to-top" type="button" data-goto="0">Back to the beginning ↑</button>
+            </div>
+          </footer>
+        </div>
+      </section>
+    </main>
+
+    <div class="intro" id="intro">
+      <div class="intro__inner">
+        <p class="intro__word">MORROW</p>
+        <p class="intro__sub">Atelier · Copenhagen</p>
+        <span class="intro__line"><i></i></span>
+        <p class="intro__hint">Entering the still house</p>
+      </div>
+    </div>
+
+    <noscript>
+      <div class="no-js">
+        <p>Atelier Morrow. Furniture for the architecture of living.</p>
+        <p>This experience requires JavaScript. Write to atelier@morrow.dk.</p>
+      </div>
+    </noscript>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

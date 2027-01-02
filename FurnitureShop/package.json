@@ -1,0 +1,15 @@
+{
+  "name": "morrow-furniture",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Atelier Morrow — a photographic furniture showcase.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^8.3.8"
+  }
+}
